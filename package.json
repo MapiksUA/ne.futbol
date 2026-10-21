@@ -1,0 +1,13 @@
+{
+  "name": "nefutbol-predictions",
+  "private": true,
+  "version": "2.0.0",
+  "description": "НЕфутбол — Артур проти Вови",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --check server.js && node --check public/seed.js && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
